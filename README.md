@@ -4,6 +4,9 @@
 - 微信小程序解包工具：https://github.com/NanZhao1512/-wxappUnpacker-?tab=readme-ov-file
 - 微信小程序反编译工具：https://github.com/Cherrison/CrackMinApp
 
+### 微信逆向分析
+- 微信小程序通信协议MMTLS逆向工具：https://github.com/citizenlab/wechat-security-report
+
 ### 爬虫工具
 - 微信小程序爬虫工具**MiniCrawler**: https://github.com/OSUSecLab/MiniCrawler
 
