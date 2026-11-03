@@ -40,6 +40,7 @@
 
 #### 权限提升恶意小程序检测
 
+- USENIX'26林志强团队-小程序API缺少scope检查**PERMSCOPE**:https://github.com/capy-zhiao/PERMSCOPE_
 - ISSTA'25南开-小程序API范围误分类漏洞检测工具**ScopeChecker**：https://github.com/an-luckydog/ScopeChecker
 - CCS'20小程序提权行为检测工具**Apiant**: https://sites.google.com/view/appinapp/ 【调通了前面的测试用例生成部分，后面的动态分析部分未调通】
 - ASE'24西交-小程序中滥用数据权限请求检测工具**MiniChecker**: https://github.com/xjtu-intsoft/MiniChecker 【可以用[coddfuse-query](https://github.com/codefuse-ai/CodeFuse-Query/tree/main)生成函数调用图,使用gdl查询执行错误】
